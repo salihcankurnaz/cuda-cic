@@ -17,6 +17,10 @@ The repository currently experiments with GPU implementations of selected operat
 
 This is **not** a complete implementation of Lean4's kernel or all of CIC. Passing the repository tests does not establish semantic equivalence with Lean's trusted kernel outside the tested fixtures and supported fragment.
 
+## Evidence milestone
+
+The [SIND0-E V5.3 milestone](docs/GRAND_ASSAULT_V5_3_SIND0_E_PROMOTION_READY_MILESTONE.md) records a differential test on a restricted inductive fragment. It did not add a new inductive acceptance path to the main checker and does not establish general equivalence with the Lean kernel.
+
 ## Representation
 
 Each encoded expression node uses seven integer fields:
